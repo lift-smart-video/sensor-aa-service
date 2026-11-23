@@ -1,0 +1,6 @@
+{
+  "type" : "commonjs",
+  "dependencies": {
+    "thrift": "^0.16.0"
+  }
+}

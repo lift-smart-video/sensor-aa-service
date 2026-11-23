@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.none.lift.sensoraas</groupId>
+  <artifactId>lift-sensoraas</artifactId>
+  <packaging>pom</packaging>
+  <version>1.0-SNAPSHOT</version>
+  <name>sensoraas</name>
+  <url>http://maven.apache.org</url>
+
+  <properties>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <maven.compiler.source>25</maven.compiler.source>
+    <maven.compiler.target>25</maven.compiler.target>
+  </properties>
+
+  <dependencyManagement>
+   <dependencies>
+	   
+    <dependency>
+      <groupId>junit</groupId>
+      <artifactId>junit</artifactId>
+      <version>3.8.1</version>
+      <scope>test</scope>
+    </dependency>
+    <dependency>
+     <groupId>com.fasterxml.jackson.module</groupId>
+     <artifactId>jackson-module-jakarta-xmlbind-annotations</artifactId>
+     <version>2.13.1</version>
+    </dependency>
+    <dependency>
+     <groupId>org.slf4j</groupId>
+     <artifactId>slf4j-simple</artifactId>
+     <version>1.7.35</version>
+    </dependency>
+   
+    <dependency>
+     <groupId>onvif-relay</groupId>
+     <artifactId>fence</artifactId>
+     <version>1.0-SNAPSHOT</version>
+    </dependency>
+    <dependency>
+     <groupId>onvif-relay</groupId>
+     <!-- artifactId>onvif-metro-api</artifactId -->
+     <artifactId>onvif-cxf-api</artifactId>
+     <version>1.0-SNAPSHOT</version>
+    </dependency>
+    <dependency>
+     <groupId>onvif-relay</groupId>
+     <artifactId>onvif-cxf-relay</artifactId>
+     <version>1.0-SNAPSHOT</version>
+    </dependency>
+    
+   </dependencies>
+  </dependencyManagement>
+
+  <modules>
+    <module>sensoraas-api</module>
+    <module>sensoraas-api-server</module>
+    <module>sensoraas-uu</module>
+    <module>tutorial</module>
+  </modules>
+
+  <build>
+   <plugins>
+    <!-- This is the ONLY plugin needed for your license summary -->
+    <plugin>
+     <groupId>org.codehaus.mojo</groupId>
+     <artifactId>license-maven-plugin</artifactId>
+     <version>2.4.0</version>
+     <executions>
+      <execution>
+       <id>aggregate-licenses</id>
+       <phase>initialize</phase> 
+       <goals>
+        <goal>aggregate-add-third-party</goal>
+       </goals>
+       <configuration>
+        <outputDirectory>${project.basedir}</outputDirectory>
+        <thirdPartyFilename>licenses-summary.txt</thirdPartyFilename>
+        <acceptPomPackaging>true</acceptPomPackaging>
+       </configuration>
+      </execution>
+     </executions>
+    </plugin>
+   </plugins>
+  </build>
+</project>

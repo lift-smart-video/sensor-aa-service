@@ -1,0 +1,10 @@
+target/**/*.class
+target/**/*.java
+target/**/*.jar
+target/**/*.py
+**/__pycache__
+/target/
+**/node_modules/**
+.idea/**
+**/package-lock.json
+**/target/**

@@ -1,0 +1,19 @@
+.pagehdr { background-color: black; white-space: nowrap; padding: 0; text-align: left; table-layout: fixed; width: 100%;}
+.pagehdr td {color: deepskyblue; font-family: sans-serif; font-weight: bold;  }
+.pagehdr td + td {color: white; text-align: centre; font-family: sans-serif; width: 70%; }
+.action { background-color: white; border-collapse: collapse; border: 2px solid;}
+.action th {color: black; text-align: centre; font-family: sans-serif;}
+.action td {color: black; text-align: left; font-family: sans-serif; text-indent: 5px;}
+.netres {background-color: white; border-collapse: collapse; border: 2px solid; color: black; }
+.netres td {padding-left: 10px; padding-right: 10px; font-family: sans-serif;}
+.devprof {background-color: white; border-collapse: collapse; border: 2px solid; color: black; }
+.devprof td {padding-left: 5px; padding-right: 5px; font-family: sans-serif;}
+.devres {background-color: white; border-collapse: collapse; border: 2px solid; color: black; width: 100%; }
+.devres td {text-align: left; padding-left: 2px; padding-right: 2px; font-family: sans-serif;}
+.devres td:last-child {text-align: right; padding-left: 2px; padding-right: 2px; font-family: sans-serif;}
+.devjson {background-color: ghostwhite; text-align: left; }
+.onvres {background-color: white; border-collapse: collapse; border: 2px solid; color: black; width: 100%; }
+.onvres td {text-align: left; padding-left: 2px; padding-right: 2px; font-family: sans-serif;}
+.onvjson {background-color: ghostwhite; text-align: left; }
+ button {background-color: lightcyan; font-family: sans-serif; }
+ .submit {background-color: lightcyan; font-family: sans-serif; }

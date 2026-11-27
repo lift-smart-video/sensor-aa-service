@@ -13,6 +13,7 @@
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <maven.compiler.source>25</maven.compiler.source>
     <maven.compiler.target>25</maven.compiler.target>
+    <jackson.version>3.1.0</jackson.version>
   </properties>
 
   <dependencyManagement>
@@ -25,9 +26,9 @@
       <scope>test</scope>
     </dependency>
     <dependency>
-     <groupId>com.fasterxml.jackson.module</groupId>
+     <groupId>tools.jackson.module</groupId>
      <artifactId>jackson-module-jakarta-xmlbind-annotations</artifactId>
-     <version>2.13.1</version>
+     <version>${jackson.version}</version>
     </dependency>
     <dependency>
      <groupId>org.slf4j</groupId>

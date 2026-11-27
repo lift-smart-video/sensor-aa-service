@@ -3,11 +3,11 @@
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <modelVersion>4.0.0</modelVersion>
   <parent>
-    <groupId>org.none.lift.sensoraas</groupId>
-    <artifactId>lift-sensoraas</artifactId>
+    <groupId>sensor-aa-service</groupId>
+    <artifactId>sensoraas</artifactId>
     <version>1.0-SNAPSHOT</version>
   </parent>
-  <groupId>org.none.lift.sensoraas</groupId>
+  <groupId>sensoraas</groupId>
   <artifactId>tutorial</artifactId>
   <version>1.0-SNAPSHOT</version>
   <name>tutorial</name>

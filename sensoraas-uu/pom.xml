@@ -2,16 +2,20 @@
 <project xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd" xmlns="http://maven.apache.org/POM/4.0.0"
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <modelVersion>4.0.0</modelVersion>
+
   <parent>
-    <groupId>org.none.lift.sensoraas</groupId>
-    <artifactId>lift-sensoraas</artifactId>
+    <groupId>sensor-aa-service</groupId>
+    <artifactId>sensoraas</artifactId>
     <version>1.0-SNAPSHOT</version>
   </parent>
-  <groupId>org.none.lift.sensoraas</groupId>
-  <artifactId>lift-sensoraas-uu</artifactId>
+
+  <groupId>sensoraas-uu</groupId>
+  <artifactId>sensoraas-uu</artifactId>
   <version>1.0-SNAPSHOT</version>
   <name>sensoraas-uu</name>
+
   <url>http://maven.apache.org</url>
+
   <dependencies>
     <dependency>
       <groupId>junit</groupId>
@@ -20,4 +24,55 @@
       <scope>test</scope>
     </dependency>
   </dependencies>
+
+ <build>
+  <plugins>
+   <plugin>
+    <groupId>org.codehaus.mojo</groupId>
+    <artifactId>exec-maven-plugin</artifactId>
+    <version>3.5.0</version>
+    <executions>
+     <execution>
+      <id>generate-thrift-sources</id>
+      <phase>generate-sources</phase>
+      <goals>
+       <goal>exec</goal>
+      </goals>
+      <configuration>
+       <!-- Use "thrift" if it is on your PATH, or provide the full path -->
+       <executable>${project.basedir}/src/main/sh/run-thrift.sh</executable>
+       <arguments>
+        <argument>${project.basedir}/../sensoraas-api</argument>
+        <argument>src/main/thrift</argument>
+        <argument>${project.build.directory}/generated-sources/thrift</argument>
+        <argument>${project.basedir}/src/main/javascript/</argument>
+       </arguments>
+      </configuration>
+     </execution>
+    </executions>
+   </plugin>
+ 
+   <!-- 2. Register the generated folder so Maven and IDEs compile it -->
+   <plugin>
+    <groupId>org.codehaus.mojo</groupId>
+    <artifactId>build-helper-maven-plugin</artifactId>
+    <version>3.6.0</version>
+    <executions>
+     <execution>
+      <id>add-thrift-source</id>
+      <phase>generate-sources</phase>
+      <goals>
+       <goal>add-source</goal>
+      </goals>
+      <configuration>
+       <sources>
+        <source>${project.build.directory}/generated-sources/thrift/gen-java</source>
+       </sources>
+      </configuration>
+     </execution>
+    </executions>
+   </plugin>
+  </plugins>
+ </build>
+
 </project>

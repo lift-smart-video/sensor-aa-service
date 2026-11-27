@@ -4,19 +4,19 @@
   <modelVersion>4.0.0</modelVersion>
   
   <parent>
-    <groupId>org.none.lift.sensoraas</groupId>
-    <artifactId>lift-sensoraas</artifactId>
+    <groupId>sensor-aa-service</groupId>
+    <artifactId>sensoraas</artifactId>
     <version>1.0-SNAPSHOT</version>
   </parent>
   
-  <artifactId>lift-sensoraas-api-server</artifactId>
+  <artifactId>sensoraas-api-server</artifactId>
   <name>sensoraas-api-server</name>
 
   <dependencies>
 
    <dependency>
      <groupId>${project.groupId}</groupId>
-     <artifactId>lift-sensoraas-api</artifactId>
+     <artifactId>sensoraas-api</artifactId>
      <version>${project.version}</version>
    </dependency>
    

@@ -102,9 +102,9 @@ public class JakDeviceOnvifDetails {
         
 	for (int i = 1; i < args.size() && i < 3; i++) {
 	  switch (args.get(i)) {
-		case "RTP-Unicast": ss.setStream(StreamType.RTP___UNICAST);
+		case "RTP-Unicast": ss.setStream(StreamType.RTP_UNICAST);
 		                    break;
-		case "RTP-Multicast": ss.setStream(StreamType.RTP___MULTICAST);
+		case "RTP-Multicast": ss.setStream(StreamType.RTP_MULTICAST);
 		                      break;
 		case "UDP": st.setProtocol(TransportProtocol.UDP);
 		            break;

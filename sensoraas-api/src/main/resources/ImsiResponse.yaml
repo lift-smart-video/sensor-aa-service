@@ -1,0 +1,47 @@
+#
+# IsmiApn.yaml
+#
+# Reversed from generated code
+#
+#
+
+swagger: "2.0"
+info:
+  title: Private 5G API
+  version: "1.0.0"
+paths: {}
+definitions:
+  ImsiResponse:
+    type: object
+    properties:
+      apns:
+        type: array
+        items:
+         $ref: './ImsiApn.yaml#/definitions/ImsiApn'
+      iccid:
+        type: string
+      imei:
+        type: string
+      imeiSv:
+        type: string
+      imsi:
+        type: string
+      ipAddress:
+        type: string
+      isBlocked:
+        type: boolean
+      isBulkProvisioned:
+        type: boolean
+      isGateway:
+        type: boolean
+      isLockedToDevice:
+        type: boolean
+      isOnline:
+        type: boolean
+      isWatchdog:
+        type: boolean
+      name:
+        type: string
+      status:
+        type: string
+

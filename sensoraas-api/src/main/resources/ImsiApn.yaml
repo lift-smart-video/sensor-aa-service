@@ -1,0 +1,29 @@
+#
+# IsmiApn.yaml
+#
+# Reversed from generated code
+#
+#
+
+swagger: "2.0"
+info:
+  title: Private 5G API
+  version: "1.0.0"
+paths: {}
+definitions:
+  ImsiApn:
+    type: object
+    properties:
+      ipAddress:
+        type: string
+      isDefault:
+        type: boolean
+      isOnline:
+        type: boolean
+      name:
+        type: string
+      rbmsCidrs:
+        type: array
+        items:
+          type: string
+

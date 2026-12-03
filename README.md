@@ -1,6 +1,6 @@
 # LIFT Sensor-as-a-Service
 
-Deep Recognition AI at Edge / Sensor-as-a-Service PoC
+TRU Recognition AI at Edge / Sensor-as-a-Service PoC
 
 ## Getting started
 
